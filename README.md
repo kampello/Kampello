@@ -1,10 +1,4 @@
 <h2 align="center">Hi 👋! Eu sou o Paulo (campelo) Paulino</h2>
-
-<p align="center">
-  <b>IT & Software Developer @ Junta de Freguesia de Quarteira 🏛️</b><br>
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineering;Maintaining+Open+Source+Systems;&center=true&width=500&height=50&color=2ea44f&vCenter=true&size=22">
-</p>
-
 ---
 
 ### 🛠️ Minha Stack Tecnológica
